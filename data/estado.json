@@ -1,1 +1,1 @@
-{"comprobado": "2026-12-09T02:28:31+01:00", "resultado": "error", "detalle": "Command '['curl', '-sS', '--fail', '--retry', '2', '--max-time', '90', '-H', 'Accept: application/json', '-A', 'Mozilla/5.0 (gasolineras-pamplona)', 'https://sedeaplicaciones.minetur.gob.es/ServiciosR"}
+{"comprobado": "2026-12-09T14:37:31+01:00", "resultado": "error", "detalle": "Command '['curl', '-sS', '--fail', '--retry', '2', '--max-time', '90', '-H', 'Accept: application/json', '-A', 'Mozilla/5.0 (gasolineras-pamplona)', 'https://sedeaplicaciones.minetur.gob.es/ServiciosR"}
